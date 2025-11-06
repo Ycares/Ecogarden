@@ -1,0 +1,6 @@
+framework:
+  cache:
+    pools:
+      app.openweather_cache:
+        adapter: cache.app          # se base sur le cache applicatif
+        default_lifetime: 600       # TTL par défaut (en secondes)
